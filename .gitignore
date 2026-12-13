@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+*.zip
+server.js
+tmp/
+.playwright-cli/
+.aistudio/
+.vercel/
+.netlify/
+.env*
+!.env.example

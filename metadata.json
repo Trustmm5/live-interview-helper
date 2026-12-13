@@ -1,0 +1,6 @@
+{
+  "name": "CueDesk",
+  "description": "Bilingual English and Hindi live interview teleprompter with real-time speech transcription, concise AI answer cues, corner overlay mode, and downloadable Chrome extension & desktop overlay starter.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
